@@ -1,0 +1,170 @@
+[
+  {
+    "name": "PM-KISAN",
+    "category": "Agriculture",
+    "summary": "Income support for eligible landholding farmer families.",
+    "documents": "Land records|Identity proof|Bank details",
+    "source": "https://pmkisan.gov.in/"
+  },
+  {
+    "name": "Atal Pension Yojana",
+    "category": "Pension",
+    "summary": "Contributory pension programme.",
+    "documents": "Identity proof|Bank account",
+    "source": "https://www.pfrda.org.in/"
+  },
+  {
+    "name": "PMAY Urban 2.0",
+    "category": "Housing",
+    "summary": "Housing assistance under applicable urban components.",
+    "documents": "Identity proof|Income proof|Housing documents",
+    "source": "https://pmay-urban.gov.in/"
+  },
+  {
+    "name": "National Scholarship Portal",
+    "category": "Education",
+    "summary": "Portal for scholarships with individual eligibility rules.",
+    "documents": "Education records|Identity proof|Income proof",
+    "source": "https://scholarships.gov.in/"
+  },
+  {
+    "name": "Ayushman Bharat PM-JAY",
+    "category": "Health",
+    "summary": "Health coverage for eligible beneficiaries.",
+    "documents": "Identity proof|Beneficiary verification",
+    "source": "https://pmjay.gov.in/"
+  },
+  {
+    "name": "PM Ujjwala Yojana",
+    "category": "Household",
+    "summary": "LPG connection support for eligible households.",
+    "documents": "Identity proof|Household documents|Bank details",
+    "source": "https://www.pmuy.gov.in/"
+  },
+  {
+    "name": "PM Vishwakarma",
+    "category": "Employment",
+    "summary": "Support for eligible traditional artisans and craftspeople.",
+    "documents": "Identity proof|Occupation details|Bank details",
+    "source": "https://pmvishwakarma.gov.in/"
+  },
+  {
+    "name": "MGNREGA",
+    "category": "Employment",
+    "summary": "Rural household wage employment programme.",
+    "documents": "Household details|Job card documents",
+    "source": "https://nrega.nic.in/"
+  },
+  {
+    "name": "PM Fasal Bima Yojana",
+    "category": "Agriculture",
+    "summary": "Crop insurance under notified conditions.",
+    "documents": "Crop details|Land or cultivation records|Bank details",
+    "source": "https://pmfby.gov.in/"
+  },
+  {
+    "name": "PM SVANidhi",
+    "category": "Employment",
+    "summary": "Credit support programme for eligible street vendors.",
+    "documents": "Vendor documentation|Identity proof|Bank details",
+    "source": "https://pmsvanidhi.mohua.gov.in/"
+  },
+  {
+    "name": "Tamil Nadu government schemes portal",
+    "category": "State resources",
+    "summary": "Explore state services and scheme information; this is a directory link, not an individual scheme.",
+    "documents": "Check individual scheme requirements",
+    "source": "https://www.tn.gov.in/"
+  },
+  {
+    "name": "PM MUDRA Yojana",
+    "category": "Business",
+    "summary": "Credit for eligible micro enterprises.",
+    "documents": "Business details|Identity proof|Bank documents",
+    "source": "https://www.mudra.org.in/"
+  },
+  {
+    "name": "PM Jeevan Jyoti Bima Yojana",
+    "category": "Insurance",
+    "summary": "Life insurance through participating institutions.",
+    "documents": "Bank account|Enrollment consent",
+    "source": "https://jansuraksha.gov.in/"
+  },
+  {
+    "name": "PM Suraksha Bima Yojana",
+    "category": "Insurance",
+    "summary": "Accident insurance through participating institutions.",
+    "documents": "Bank account|Enrollment consent",
+    "source": "https://jansuraksha.gov.in/"
+  },
+  {
+    "name": "Sukanya Samriddhi Yojana",
+    "category": "Savings",
+    "summary": "Savings account for eligible girl children.",
+    "documents": "Birth certificate|Guardian documents",
+    "source": "https://www.indiapost.gov.in/"
+  },
+  {
+    "name": "PM Matru Vandana Yojana",
+    "category": "Women and children",
+    "summary": "Maternity benefit subject to programme conditions.",
+    "documents": "Identity proof|Pregnancy records|Bank details",
+    "source": "https://pmmvy.wcd.gov.in/"
+  },
+  {
+    "name": "PMAY Gramin",
+    "category": "Housing",
+    "summary": "Rural housing assistance subject to beneficiary selection.",
+    "documents": "Household records|Identity proof",
+    "source": "https://pmayg.nic.in/"
+  },
+  {
+    "name": "Pudhumai Penn",
+    "category": "Education",
+    "summary": "Tamil Nadu higher education support for eligible female students.",
+    "documents": "Education records|Bank details",
+    "source": "https://www.tn.gov.in/"
+  },
+  {
+    "name": "Tamil Pudhalvan",
+    "category": "Education",
+    "summary": "Tamil Nadu higher education support for eligible male students.",
+    "documents": "Education records|Bank details",
+    "source": "https://www.tn.gov.in/"
+  },
+  {
+    "name": "Kalaignar Magalir Urimai Thogai",
+    "category": "Women and children",
+    "summary": "Tamil Nadu assistance for eligible women heads of households.",
+    "documents": "Household records|Bank details",
+    "source": "https://kmut.tn.gov.in/"
+  },
+  {
+    "name": "Chief Minister Comprehensive Health Insurance Scheme",
+    "category": "Health",
+    "summary": "Tamil Nadu health insurance for eligible households.",
+    "documents": "Household records|Income proof",
+    "source": "https://www.cmchistn.com/"
+  },
+  {
+    "name": "Unemployed Youth Employment Generation Programme",
+    "category": "Business",
+    "summary": "Tamil Nadu enterprise support for eligible unemployed youth.",
+    "documents": "Education records|Project details",
+    "source": "https://www.myscheme.gov.in/search/state/Tamil%20Nadu"
+  },
+  {
+    "name": "Integrated Pest Management Demonstration Cum Training",
+    "category": "Agriculture",
+    "summary": "Tamil Nadu farmer training in pest management.",
+    "documents": "Confirm documents with department",
+    "source": "https://www.myscheme.gov.in/schemes/ipmdct"
+  },
+  {
+    "name": "Weaver MUDRA Scheme",
+    "category": "Business",
+    "summary": "Credit support for eligible handloom weavers and organisations.",
+    "documents": "Weaver identity|Yarn passbook where applicable",
+    "source": "https://www.myscheme.gov.in/schemes/nhdpccwms"
+  }
+]
