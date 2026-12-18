@@ -9,6 +9,8 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, field_validator
 
+from pydantic import BaseModel, Field, field_validator, ConfigDict
+
 from google import genai
 from google.genai import types
 
@@ -65,11 +67,12 @@ class ChatQuestion(BaseModel):
 
 
 class ProfileInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
     age_range: str | None = Field(default=None, max_length=30)
     state: str | None = Field(default=None, max_length=80)
     occupation: str | None = Field(default=None, max_length=80)
     residence: str | None = Field(default=None, max_length=30)
-    landholding: str | None = Field(default=None, max_length=80)
 
 
 def get_scope(scheme: dict[str, Any]) -> str:
@@ -167,7 +170,7 @@ async def chat(payload: ChatQuestion) -> dict[str, str]:
     try:
         client = genai.Client(api_key=api_key)
         result = await client.aio.models.generate_content(
-            model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
+model="gemini-3.5-flash-lite",
             contents=json.dumps(
                 {"question": payload.question, "requested_language": payload.language},
                 ensure_ascii=False,
